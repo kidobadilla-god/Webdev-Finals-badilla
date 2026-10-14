@@ -1,0 +1,106 @@
+/* ===== Unreneseen - external style sheet (webdev3: External CSS) ===== */
+/* Linked in the <head> of every page with <link rel="stylesheet" href="..."> */
+
+/* ---- Basic text styling (webdev2: color, font-size, font-family, text-align) ---- */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #222222;
+  background-color: #f2f4fa;
+  max-width: 700px;
+  margin: 0 auto;     /* box model: margin = space OUTSIDE the element */
+  padding: 0 16px;    /* box model: padding = space INSIDE the element */
+}
+
+h1 { font-size: 30px; margin-top: 24px; }
+h2 { font-size: 22px; }
+h3 { font-size: 18px; }
+h4 { font-size: 16px; }
+a  { color: #3f55c8; }
+
+/* ---- Flexbox: the menu (webdev3: display, justify-content, align-items) ---- */
+nav {
+  background-color: white;
+  border-bottom: 3px solid #3f55c8;
+  padding: 10px 16px;
+  margin: 0 -16px;    /* stretch the bar to the edges of the screen */
+}
+
+nav ul {
+  display: flex;               /* turns the <ul> into a flex container */
+  flex-direction: row;         /* items go left to right */
+  align-items: center;         /* line items up in the middle */
+  flex-wrap: wrap;             /* move to next line on small screens */
+  list-style: none;            /* remove bullets */
+  margin: 0;
+  padding: 0;
+}
+
+nav li { margin-right: 16px; }
+nav img { width: 24px; height: 24px; }
+nav a { color: #222222; text-decoration: none; }
+nav a:hover { color: #3f55c8; }
+.brand { display: flex; align-items: center; font-weight: bold; }
+.brand img { margin-right: 6px; }
+
+/* ---- Box model: cards (width, padding, margin, border) ---- */
+.box {
+  background-color: white;
+  border: 1px solid #d5d9e8;
+  border-radius: 8px;
+  padding: 14px;           /* space inside the card */
+  margin: 12px 0;          /* space outside the card */
+}
+
+/* ---- Flexbox: cards side by side ---- */
+.cards {
+  display: flex;
+  flex-wrap: wrap;                 /* wrap to next line if no space */
+  justify-content: space-between;  /* spread items across the row */
+}
+
+.cards .box {
+  width: 30%;
+  min-width: 170px;
+}
+
+/* ---- Flexbox: a row with text on the left and a button on the right ---- */
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ---- Forms: a column of fields ---- */
+form {
+  display: flex;
+  flex-direction: column;   /* items go top to bottom */
+}
+
+label { font-weight: bold; font-size: 14px; }
+
+input, textarea {
+  width: 100%;
+  box-sizing: border-box;   /* so padding doesn't make the box wider than 100% */
+  padding: 8px;
+  margin: 4px 0 12px 0;     /* top right bottom left */
+  border: 1px solid #c3c8da;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+button {
+  background-color: #3f55c8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 14px;
+  cursor: pointer;
+}
+
+button:hover { background-color: #2f419f; }
+
+.error { color: #c0392b; font-size: 14px; min-height: 18px; }
+img.logo { width: 80px; height: 80px; }
+
+footer { text-align: center; font-size: 13px; color: #777777; margin: 30px 0 10px 0; }

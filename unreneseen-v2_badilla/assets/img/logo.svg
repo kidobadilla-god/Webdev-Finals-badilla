@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="140 150 440 470" role="img" aria-label="Unreneseen logo">
+  <title>Unreneseen logo: a shield with a check mark</title>
+  <!-- blue shield (open at the bottom right) -->
+  <path fill="#0b5ca5" d="M165 200 Q270 215 362 172 Q455 215 558 200 Q565 280 545 352 L508 315 Q515 285 512 258 Q430 262 362 226 Q295 262 212 258 Q220 360 272 437 L240 468 Q175 360 165 200 Z"/>
+  <!-- green check mark -->
+  <polygon fill="#4cd100" points="262,495 298,462 356,520 506,373 540,408 356,591"/>
+</svg>

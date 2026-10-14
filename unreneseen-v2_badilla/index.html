@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home - Unreneseen</title>
+  <!-- External CSS: one style sheet shared by all pages -->
+  <link rel="stylesheet" href="src/css/style.css">
+
+</head>
+<body data-page="index">
+  <!-- Menu: an unordered list (<ul>) of links (<a>), styled with flexbox -->
+  <nav>
+    <ul>
+      <li class="brand"><img src="assets/img/logo.svg" alt="Unreneseen logo"><a href="index.html">Unreneseen</a></li>
+      <li><a href="pages/feed.html">Feed</a></li>
+      <li><a href="pages/profile.html">Profile</a></li>
+      <li><a href="pages/privacy.html">Privacy</a></li>
+      <li><a href="pages/about.html">About</a></li>
+      <li><a href="pages/login.html">Login</a></li>
+      <li><a href="#" id="logout">Logout</a></li>
+    </ul>
+  </nav>
+
+  <div>
+    <img class="logo" src="assets/img/logo.svg" alt="Unreneseen logo">
+    <h1>Unreneseen</h1>
+    <p>A social network where you can share ideas without being tracked.</p>
+    <p><a href="pages/signup.html">Sign up</a> | <a href="pages/login.html">Log in</a> | <a href="#how">How it works</a></p>
+  </div>
+
+  <h2>Why Unreneseen?</h2>
+  <!-- three divs inside a flex container -->
+  <div class="cards">
+    <div class="box"><h3>No tracking</h3><p>We collect nothing about you.</p></div>
+    <div class="box"><h3>Your data</h3><p>Everything stays in your browser.</p></div>
+    <div class="box"><h3>Speak freely</h3><p>Post without being profiled.</p></div>
+  </div>
+
+  <!-- anchor with an id: the link "How it works" above jumps here -->
+  <h2 id="how">How it works</h2>
+  <ol>
+    <li>Create an account on the sign up page.</li>
+    <li>Log in.</li>
+    <li>Write a post in the feed.</li>
+    <li>Visit the privacy page any time to delete your data.</li>
+  </ol>
+
+  <footer>Unreneseen prototype. Your data stays in your browser.</footer>
+  <script src="src/js/main.js"></script>
+</body>
+</html>

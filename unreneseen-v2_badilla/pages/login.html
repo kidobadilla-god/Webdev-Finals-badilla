@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login - Unreneseen</title>
+  <!-- External CSS: one style sheet shared by all pages -->
+  <link rel="stylesheet" href="../src/css/style.css">
+
+</head>
+<body data-page="login">
+  <!-- Menu: an unordered list (<ul>) of links (<a>), styled with flexbox -->
+  <nav>
+    <ul>
+      <li class="brand"><img src="../assets/img/logo.svg" alt="Unreneseen logo"><a href="../index.html">Unreneseen</a></li>
+      <li><a href="../pages/feed.html">Feed</a></li>
+      <li><a href="../pages/profile.html">Profile</a></li>
+      <li><a href="../pages/privacy.html">Privacy</a></li>
+      <li><a href="../pages/about.html">About</a></li>
+      <li><a href="../pages/login.html">Login</a></li>
+      <li><a href="#" id="logout">Logout</a></li>
+    </ul>
+  </nav>
+
+  <h1>Login</h1>
+  <form id="loginForm" class="box">
+    <label>Username</label>
+    <input type="text" id="username">
+    <label>Password</label>
+    <input type="password" id="password">
+    <p class="error" id="error"></p>
+    <button type="submit">Log in</button>
+  </form>
+  <p>No account? <a href="signup.html">Sign up</a></p>
+
+  <footer>Unreneseen prototype. Your data stays in your browser.</footer>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

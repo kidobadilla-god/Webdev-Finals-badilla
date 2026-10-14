@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile - Unreneseen</title>
+  <!-- External CSS: one style sheet shared by all pages -->
+  <link rel="stylesheet" href="../src/css/style.css">
+
+</head>
+<body data-page="profile">
+  <!-- Menu: an unordered list (<ul>) of links (<a>), styled with flexbox -->
+  <nav>
+    <ul>
+      <li class="brand"><img src="../assets/img/logo.svg" alt="Unreneseen logo"><a href="../index.html">Unreneseen</a></li>
+      <li><a href="../pages/feed.html">Feed</a></li>
+      <li><a href="../pages/profile.html">Profile</a></li>
+      <li><a href="../pages/privacy.html">Privacy</a></li>
+      <li><a href="../pages/about.html">About</a></li>
+      <li><a href="../pages/login.html">Login</a></li>
+      <li><a href="#" id="logout">Logout</a></li>
+    </ul>
+  </nav>
+
+  <h1>My Profile</h1>
+  <div class="box">
+    <h2 id="showName"></h2>
+    <h3 id="showUser"></h3>
+    <p id="showBio"></p>
+    <p>Posts: <span id="postCount">0</span></p>
+  </div>
+  <h2>Edit profile</h2>
+  <form id="profileForm" class="box">
+    <label>Display name</label>
+    <input type="text" id="nameInput">
+    <label>Bio</label>
+    <textarea id="bioInput" rows="3" maxlength="160"></textarea>
+    <button type="submit">Save</button>
+  </form>
+
+  <footer>Unreneseen prototype. Your data stays in your browser.</footer>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>

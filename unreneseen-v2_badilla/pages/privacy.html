@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy - Unreneseen</title>
+  <!-- External CSS: one style sheet shared by all pages -->
+  <link rel="stylesheet" href="../src/css/style.css">
+  <!-- Internal CSS: a <style> element in the <head> (only affects this page) -->
+  <style>
+    .warning { border: 2px solid #c0392b; }
+    .warning h2 { color: #c0392b; }
+  </style>
+</head>
+<body data-page="privacy">
+  <!-- Menu: an unordered list (<ul>) of links (<a>), styled with flexbox -->
+  <nav>
+    <ul>
+      <li class="brand"><img src="../assets/img/logo.svg" alt="Unreneseen logo"><a href="../index.html">Unreneseen</a></li>
+      <li><a href="../pages/feed.html">Feed</a></li>
+      <li><a href="../pages/profile.html">Profile</a></li>
+      <li><a href="../pages/privacy.html">Privacy</a></li>
+      <li><a href="../pages/about.html">About</a></li>
+      <li><a href="../pages/login.html">Login</a></li>
+      <li><a href="#" id="logout">Logout</a></li>
+    </ul>
+  </nav>
+
+  <h1>Privacy</h1>
+  <h2>What we store</h2>
+  <ul>
+    <li>Your username and display name</li>
+    <li>Your bio</li>
+    <li>A hashed password (not the real one)</li>
+    <li>Your posts and likes</li>
+  </ul>
+  <!-- inline style: style="property:value;" (webdev3: Inline CSS) -->
+  <p style="color: green; font-weight: bold;">All of this stays in this browser. We have no server.</p>
+
+  <div class="box warning">
+    <h2>Delete my account</h2>
+    <p>This removes your account and your posts from this browser.</p>
+    <button id="deleteBtn">Delete my account</button>
+  </div>
+
+  <footer>Unreneseen prototype. Your data stays in your browser.</footer>
+  <script src="../src/js/main.js"></script>
+</body>
+</html>
