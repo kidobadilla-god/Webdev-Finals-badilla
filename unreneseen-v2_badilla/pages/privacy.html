@@ -31,19 +31,19 @@
   <ul>
     <li>Your username and display name</li>
     <li>Your bio</li>
-    <li>A hashed password (not the real one)</li>
+    <li>A salted hash of your password (never the real one)</li>
     <li>Your posts and likes</li>
   </ul>
   <!-- inline style: style="property:value;" (webdev3: Inline CSS) -->
-  <p style="color: green; font-weight: bold;">All of this stays in this browser. We have no server.</p>
+  <p style="color: green; font-weight: bold;">All of this is stored in our database, only to run your account. We use no trackers. You log in with a token (JWT) that is kept in this tab and is gone when you close it.</p>
 
   <div class="box warning">
     <h2>Delete my account</h2>
-    <p>This removes your account and your posts from this browser.</p>
+    <p>This removes your account, your posts and your likes from our database.</p>
     <button id="deleteBtn">Delete my account</button>
   </div>
 
-  <footer>Unreneseen prototype. Your data stays in your browser.</footer>
+  <footer>Unreneseen prototype. We store only what you give us, and you can delete it any time.</footer>
   <script src="../src/js/main.js"></script>
 </body>
 </html>
